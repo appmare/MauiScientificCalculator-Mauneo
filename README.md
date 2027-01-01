@@ -59,6 +59,10 @@ to choose: [Mauneo's documentation](https://mauneo.com/docs.html#browser).
 
 Nothing in `Views/` or `ViewModels/` was edited.
 
+## More samples
+
+All the samples, questions and bug reports are in [Mauneo: web support for .NET MAUI](https://github.com/appmare/Mauneo-Maui-Web).
+
 ## Licence
 
 The app is MIT, © 2022 Naweed Akram (see [LICENSE](LICENSE)). The web host project added here is MIT too.
